@@ -16,7 +16,7 @@ imagesize==1.2.0
 importlib-metadata==4.8.2
 iniconfig==1.1.1
 inspyred==1.0.1
-Jinja2==2.11.1
+Jinja2==3.1.6
 kiwisolver==1.1.0
 libcst==0.3.1
 lmfit==1.0.0
